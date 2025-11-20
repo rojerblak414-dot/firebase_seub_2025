@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761832801388",
+    "project_id": "fir-seub-2025",
+    "storage_bucket": "fir-seub-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761832801388:android:efd2a349b93cc141b84449",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZyYLHIiYtyodmfe768indrteHKth4FeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
